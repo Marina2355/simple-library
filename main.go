@@ -18,9 +18,3 @@ func main() {
 
 }
 
-
-
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/Marina2355/simple-library.git
-git push -u origin main
